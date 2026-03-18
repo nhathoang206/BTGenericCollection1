@@ -12,3 +12,4 @@ C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\
 C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.pdb
 C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.genruntimeconfig.cache
 C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\ref\BTgenericcollection1.dll
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.sourcelink.json
