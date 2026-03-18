@@ -1,13 +1,15 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
 
 class Program
 {
     static void Main()
     {
         Console.WriteLine("SV: Tran Nhat Hoang - MSV: 2415053122115 - Lop: 225LTC#01\n");
-        List<int> numbers = new List<int> { 1, 2, 3, 4, 5, 6, 7, 8 };
-        Console.WriteLine($"So luong so chan: {numbers.Count(n => n % 2 == 0)}");
+        List<string> students = new List<string> { "An", "Binh", "Chi" };
+        Console.Write("Nhap ten can xoa: ");
+        string name = Console.ReadLine();
+        if (students.Remove(name)) Console.WriteLine("Da xoa thanh cong.");
+        else Console.WriteLine("Khong tim thay ten.");
     }
 }
