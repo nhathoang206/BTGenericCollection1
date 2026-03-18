@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BTgenericcollection1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+96074e407d2ca65e6f0cd838968d09382f489265")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d65f5d2fc7353b55480d1856444397cafb27919a")]
 [assembly: System.Reflection.AssemblyProductAttribute("BTgenericcollection1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BTgenericcollection1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
