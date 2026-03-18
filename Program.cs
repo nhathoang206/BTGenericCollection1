@@ -6,9 +6,9 @@ class Program
     static void Main()
     {
         Console.WriteLine("SV: Tran Nhat Hoang - MSV: 2415053122115 - Lop: 225LTC#01\n");
-        List<string> list = new List<string> { "Apple", "Banana", "Orange" };
-        Console.Write("Nhap chuoi can kiem tra: ");
-        string search = Console.ReadLine();
-        Console.WriteLine(list.Contains(search) ? "Ton tai." : "Khong ton tai.");
+        List<int> numbers = new List<int> { 9, 1, 5, 3, 7 };
+        numbers.Sort();
+        Console.WriteLine("Danh sach sau khi sap xep:");
+        numbers.ForEach(n => Console.Write(n + " "));
     }
 }
