@@ -6,9 +6,9 @@ class Program
     static void Main()
     {
         Console.WriteLine("SV: Tran Nhat Hoang - MSV: 2415053122115 - Lop: 225LTC#01\n");
-        List<int> numbers = new List<int> { 9, 1, 5, 3, 7 };
-        numbers.Sort();
-        Console.WriteLine("Danh sach sau khi sap xep:");
-        numbers.ForEach(n => Console.Write(n + " "));
+        List<int> list = new List<int> { 1, 2, 3, 4, 5 };
+        list.Reverse();
+        Console.WriteLine("Danh sach sau khi dao nguoc:");
+        list.ForEach(n => Console.Write(n + " "));
     }
 }
