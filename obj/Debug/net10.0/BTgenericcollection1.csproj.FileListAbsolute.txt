@@ -1,0 +1,14 @@
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\bin\Debug\net10.0\BTgenericcollection1.exe
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\bin\Debug\net10.0\BTgenericcollection1.deps.json
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\bin\Debug\net10.0\BTgenericcollection1.runtimeconfig.json
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\bin\Debug\net10.0\BTgenericcollection1.dll
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\bin\Debug\net10.0\BTgenericcollection1.pdb
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.AssemblyInfoInputs.cache
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.AssemblyInfo.cs
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.csproj.CoreCompileInputs.cache
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.dll
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\refint\BTgenericcollection1.dll
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.pdb
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\BTgenericcollection1.genruntimeconfig.cache
+C:\Users\nhath\source\repos\BTgenericcollection1\BTgenericcollection1\obj\Debug\net10.0\ref\BTgenericcollection1.dll
